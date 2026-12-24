@@ -1,7 +1,7 @@
 def getSquareCount(treesMap, i, j):
         line = treesMap[i]
         if j + 1 >= len(line):
-            return False
+            return 0
 
         squareCount = 0
         for k in range(j + 1, len(line)):
